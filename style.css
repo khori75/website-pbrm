@@ -1,0 +1,190 @@
+*, html, body {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: Bernard MT Condensed;
+	scroll-behavior: smooth;
+}
+
+header {
+	background: #1A2238;
+	color: #eaeaea;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	align-items: center;
+	gap: 10px;
+}
+
+.pbrm {
+	max-width: 60px;
+	height: auto;
+	margin-left: 10px;
+}
+
+.logo{
+	margin-right: auto;
+	margin-left: 0px;
+	cursor: pointer;
+	transition: all .5s ease 0s;
+}
+
+.logo:hover {
+	color: #FF6A3D;
+	transform: rotate(2deg);
+}
+
+.btn-cta {
+	margin-right: 10px;
+	border: none;
+	font-size: 20px;
+	padding: 6px 12px;
+	background: #FF6A3D;
+	border-radius: 8px;
+	cursor: pointer;
+}
+
+nav ul{
+	display: flex;
+	padding: 15px;
+}
+
+li {
+	list-style-type: none;
+	padding: 10px;
+}
+
+li a:hover {
+	color: #FF6A3D;
+	transform: rotate(2deg);
+}
+
+li a {
+	transition: all .5s ease 0s;
+	display: inline-block;
+}
+
+a {
+	color: #eaeaea;
+	text-decoration: none;
+}
+
+.container {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 6px 0px;
+}
+
+.intro {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 10px;
+	text-align: center;
+}
+.title {
+	font-size: 32px;
+	font-weight: bold;
+	font-family: Bernard MT Condensed
+}
+.description {
+	font-size: 42px;
+	font-weight: bolder;
+	font-family: Bernard MT Condensed
+}
+
+.img-foto {
+	width: 100%;
+	max-width: 500px;
+	height: auto;
+	padding: 10px;
+}
+
+.paralax {
+	background-image: url('assets/foto/Pamflet.jpg');
+	background-attachment: fixed;
+	background-position: center;
+	background-repeat: no-repeat;
+	background: cover;
+	height: 100vh
+}
+
+.tentang {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	background: #1A2238;
+	color: #eaeaea;
+	padding: 10px;
+}
+
+.judul {
+	font-size: 22px;
+	font-family: Bernard MT Condensed
+}
+.ket1 {
+	font-size: 18px;
+	font-weight: bold;
+	font-family: Arial Narrow
+}
+
+.ket2 {
+	font-size: 18px;
+	font-weight: bold;
+	font-family: Arial Narrow
+}
+
+.gabung {
+	margin-top: 10px;
+}
+
+.card {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	align-items: center;
+	gap: 6px;
+}
+
+.card-item {
+	text-align: center;
+	width: 17%;
+	background: #f7f7f7;
+	color: #222;
+	padding: 5px;
+	box-shadow: 2px 5px 5px 5px rgba(0,0,0,0.5);
+}
+
+.icon {
+	margin: 5px;
+	width: 50px;
+	height: 50px;
+}
+
+footer {
+	font-size: 14px;
+	font-weight: normal;
+	padding: 5px;
+	text-align: center;
+	background: #1A2238;
+	color: #eaeaea;
+}
+
+@media screen and (max-width: 500px) {
+	.card {
+		flex-direction: column;
+	}
+	.card-item {
+		width: 100%;
+	}
+	
+	.container {
+		padding: 0;
+	}
+}
+
+.img-foto {
+	padding: 0;
+}
